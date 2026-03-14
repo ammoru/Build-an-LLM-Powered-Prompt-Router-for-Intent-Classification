@@ -1,0 +1,15 @@
+{
+  "name": "llm-prompt-router",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Two-stage intent router using Groq with persona prompts and CLI demo",
+  "main": "src/cli.js",
+  "scripts": {
+    "start": "node src/cli.js",
+    "batch": "node scripts/runBatch.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "groq-sdk": "^0.7.0"
+  }
+}
